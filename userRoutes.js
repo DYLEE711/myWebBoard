@@ -8,7 +8,9 @@ router.route('/reg')
 res.render('');
 })
 .post(async (req, res) => {
-
+// post data 가져오기
+  const {userid, passwd, name, email} = req.body;
+  if( !userid || !passwd || !name || !
 });
 
 module.exports = router;
